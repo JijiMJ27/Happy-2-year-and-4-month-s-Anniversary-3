@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary! ❤️</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Fira+Sans+Condensed:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+   <audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mp3">
+</audio>
+
+    <div class="container">
+        <header class="fade-in">
+            <button id="music-btn" onclick="toggleMusic()">🎵 მუსიკის ჩართვა</button>
+            <h1>გილოცავ ჩვენ დღეს, ცემო პლინცეცა! ✨</h1>
+            <p class="subtitle">ყოველი წამი შენთან ერთად საჩუქარია</p>
+        </header>
+
+        <div class="photo-frame fade-in">
+            <img src="chveni-foto.jpg" alt="ჩვენ" id="main-photo">
+        </div>
+
+        <div class="counter-section fade-in">
+            <h2>ჩვენი დრო ერთად:</h2>
+            <div id="timer">იტვირთება...</div>
+        </div>
+
+        <div class="grid fade-in">
+            <div class="card" onclick="revealMessage(this, 'შენ ხარ ჩემი სიმშვიდე და ყველაზე მყუდრო ადგილი ამ სამყაროში. 🥰')">
+                <h3>რატომ შენ?</h3>
+                <p class="tap-text">(დააკლიკე)</p>
+            </div>
+            <div class="card" onclick="revealMessage(this, 'ყველა ის მომენტი, როცა ერთად ვიცინით ან თუნდაც ჩუმად ვსხედვართ, ჩემთვის უძვირფასესია. 🤍')">
+                <h3>ჩვენი მომენტები</h3>
+                <p class="tap-text">(დააკლიკე)</p>
+            </div>
+        </div>
+
+        <div class="surprise-section fade-in">
+            <button id="surprise-btn" onclick="triggerSurprise()">დააჭირე სიურპრიზისთვის 🌟</button>
+            <div id="secret-letter" class="hidden">
+                <p>იმ წამიდან როდესაც გაგიცანი ჩემი ცხოვრება სულ მთლიანად სიყვარულით და ბედნიერებით აივსო, ყოველთვის დიდი სიხარული სითბო და სინათლე შემოგაქვს ჩემში რაც ყოველთვის მაკლდა, ძალიან მიხარია რომ არსებობ და ჩემ გვერდით მყავს ადამიანი, რომელიც მუდამ ჩემ გვერდით იქნება და მუდამ შეძლებს ჩემ გაძლიერებას. 🥂✨</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
